@@ -18,7 +18,7 @@ def load_model():
 def load_data():
     return pd.read_csv(DATA)
 
-st.title("🛡️ Fraud Detection & Risk Analytics")
+st.title("Fraud Detection & Risk Analytics")
 st.caption("Upload transactions to score risk and visualize fraud patterns.")
 
 model = load_model()
